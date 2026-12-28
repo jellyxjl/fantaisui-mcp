@@ -3,6 +3,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 [![Remote MCP](https://img.shields.io/badge/MCP-Streamable%20HTTP%20%2B%20Stdio-9b402d)](https://fantaisui.app/mcp)
 [![Powered by Fantaisui](https://img.shields.io/badge/Web%20Tool-fantaisui.app-18392f)](https://fantaisui.app/)
+[![fantaisui-mcp MCP server](https://glama.ai/mcp/servers/jellyxjl/fantaisui-mcp/badges/score.svg)](https://glama.ai/mcp/servers/jellyxjl/fantaisui-mcp)
 [![Fantaisui MCP connector](https://glama.ai/mcp/connectors/io.github.jellyxjl/fantaisui-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jellyxjl/fantaisui-mcp)
 
 A **deterministic, zero-hallucination Model Context Protocol (MCP) server** for Chinese zodiac calculation across the **Lichun (立春) solar-term boundary vs. Lunar New Year Day 1 (1945–2028)**, 5-category **Fan Tai Sui (犯太歲：值、沖、刑、害、破)** family lookups (2026–2028), **Xie Tai Sui (謝太歲)** ritual dates, and **verified 2027 (民國 116 年) Taiwan 14 major temples An Tai Sui (安太歲／點燈)** announcements.
@@ -84,6 +85,15 @@ claude mcp add --transport http fantaisui https://fantaisui.app/mcp
 
 - **Astronomical Solar Terms & Lunar New Year Dates (1945–2028)**: Verified against the Hong Kong Observatory 1901–2100 Gregorian-Lunar Conversion Tables and the Taipei Astronomical Museum 2027 Ephemeris (`UTC+8`).
 - **2027 (民國 116 年丁未羊年) Taiwan Temple Announcements**: Directly verified against official announcements from 艋舺龍山寺, 臺北行天宮, 松山慈祐宮, 大龍峒保安宮, 臺北關渡宮, 中和烘爐地南山福德宮, 中壢仁海宮, 大甲鎮瀾宮, 鹿港天后宮, 西螺福興宮, 北港朝天宮, 北港武德宮, 新營太子宮, and 鹿野聖安宮. Full human-readable guides and family comparison cards are available at **[fantaisui.app](https://fantaisui.app/)**.
+
+---
+
+## Try Online on Glama
+
+You can inspect and test `fantaisui-mcp` online before installing it via the **[Glama MCP Server Listing](https://glama.ai/mcp/servers/jellyxjl/fantaisui-mcp)** and **[Glama Remote Connector](https://glama.ai/mcp/connectors/io.github.jellyxjl/fantaisui-mcp)**:
+
+- Browse all 4 deterministic almanac & temple tools and check the server's quality score.
+- Test tool calls interactively in your browser using **[MCP Inspector](https://glama.ai/mcp/inspector)**.
 
 ---
 
