@@ -1,0 +1,41 @@
+{
+  "name": "fantaisui-mcp",
+  "version": "1.0.0",
+  "description": "Deterministic Chinese Almanac (干支/立春 Lichun 1945-2028), Fan Tai Sui (犯太歲五類), and verified 2027 Taiwan 14 major temples An Tai Sui MCP Server.",
+  "type": "module",
+  "homepage": "https://fantaisui.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jellyxjl/fantaisui-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jellyxjl/fantaisui-mcp/issues"
+  },
+  "license": "MIT",
+  "author": "Fantaisui (https://fantaisui.app)",
+  "bin": {
+    "fantaisui-mcp": "./bin/fantaisui-mcp.mjs"
+  },
+  "main": "./src/core.mjs",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node ./bin/fantaisui-mcp.mjs",
+    "test": "node --test ./test/*.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "chinese-almanac",
+    "chinese-zodiac",
+    "lichun",
+    "solar-terms",
+    "bazi",
+    "fan-tai-sui",
+    "an-tai-sui",
+    "taiwan",
+    "astrology"
+  ]
+}

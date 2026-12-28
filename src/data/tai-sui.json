@@ -1,0 +1,196 @@
+{
+  "signs": [
+    {
+      "id": "rat",
+      "zh": "鼠",
+      "emoji": "🐀",
+      "en": "Rat"
+    },
+    {
+      "id": "ox",
+      "zh": "牛",
+      "emoji": "🐂",
+      "en": "Ox"
+    },
+    {
+      "id": "tiger",
+      "zh": "虎",
+      "emoji": "🐅",
+      "en": "Tiger"
+    },
+    {
+      "id": "rabbit",
+      "zh": "兔",
+      "emoji": "🐇",
+      "en": "Rabbit"
+    },
+    {
+      "id": "dragon",
+      "zh": "龍",
+      "emoji": "🐲",
+      "en": "Dragon"
+    },
+    {
+      "id": "snake",
+      "zh": "蛇",
+      "emoji": "🐍",
+      "en": "Snake"
+    },
+    {
+      "id": "horse",
+      "zh": "馬",
+      "emoji": "🐴",
+      "en": "Horse"
+    },
+    {
+      "id": "goat",
+      "zh": "羊",
+      "emoji": "🐐",
+      "en": "Goat"
+    },
+    {
+      "id": "monkey",
+      "zh": "猴",
+      "emoji": "🐵",
+      "en": "Monkey"
+    },
+    {
+      "id": "rooster",
+      "zh": "雞",
+      "emoji": "🐔",
+      "en": "Rooster"
+    },
+    {
+      "id": "dog",
+      "zh": "狗",
+      "emoji": "🐕",
+      "en": "Dog"
+    },
+    {
+      "id": "pig",
+      "zh": "豬",
+      "emoji": "🐷",
+      "en": "Pig"
+    }
+  ],
+  "relationTypes": {
+    "zhi": {
+      "zh": "值太歲",
+      "en": "Zhi Tai Sui",
+      "short": "出生生肖與流年同支，俗稱本命年。"
+    },
+    "chong": {
+      "zh": "沖太歲",
+      "en": "Chong Tai Sui",
+      "short": "出生年與流年在地支圓周上相對，俗稱六沖。"
+    },
+    "xing": {
+      "zh": "刑太歲",
+      "en": "Xing Tai Sui",
+      "short": "本站依三刑、自刑等民俗分類對照，各家取法不同。"
+    },
+    "hai": {
+      "zh": "害太歲",
+      "en": "Hai Tai Sui",
+      "short": "地支配對為六害之一，並不代表有人會對你不利。"
+    },
+    "po": {
+      "zh": "破太歲",
+      "en": "Po Tai Sui",
+      "short": "地支配對為六破之一，無法用來預測財物損失。"
+    }
+  },
+  "years": {
+    "2026": {
+      "ganzhi": "丙午",
+      "sign": "horse",
+      "signZh": "馬年",
+      "taisuiName": "文哲大將軍",
+      "direction": "正南方",
+      "suipoDirection": "正北方",
+      "relations": {
+        "zhi": [
+          "horse"
+        ],
+        "chong": [
+          "rat"
+        ],
+        "xing": [
+          "horse"
+        ],
+        "hai": [
+          "ox"
+        ],
+        "po": [
+          "rabbit"
+        ]
+      }
+    },
+    "2027": {
+      "ganzhi": "丁未",
+      "sign": "goat",
+      "signZh": "羊年",
+      "taisuiName": "繆丙大將軍",
+      "direction": "西南方",
+      "suipoDirection": "東北方",
+      "relations": {
+        "zhi": [
+          "goat"
+        ],
+        "chong": [
+          "ox"
+        ],
+        "xing": [
+          "ox",
+          "dog"
+        ],
+        "hai": [
+          "rat"
+        ],
+        "po": [
+          "dog"
+        ]
+      }
+    },
+    "2028": {
+      "ganzhi": "戊申",
+      "sign": "monkey",
+      "signZh": "猴年",
+      "taisuiName": "徐浩大將軍",
+      "direction": "西南方",
+      "suipoDirection": "東北方",
+      "relations": {
+        "zhi": [
+          "monkey"
+        ],
+        "chong": [
+          "tiger"
+        ],
+        "xing": [
+          "tiger",
+          "snake"
+        ],
+        "hai": [
+          "pig"
+        ],
+        "po": [
+          "snake"
+        ]
+      }
+    }
+  },
+  "resolutionAdvice": {
+    "rat": "分清年份和宮廟的口徑，再決定要不要登記。",
+    "ox": "沖與刑可同時出現，但不用因此重複登記。",
+    "tiger": "先看清楚是流年還是月份，再對照生肖。",
+    "rabbit": "公告若分「宜安」和「犯太歲」，兩欄請分開讀。",
+    "dragon": "若廟裡的名單與本站不同，請依該廟公告辦理。",
+    "snake": "生辰不確定先問廟方，不用自行猜測。",
+    "horse": "去年安奉過的，記得先問原宮廟如何辭謝。",
+    "goat": "穿紅是部分家庭的習俗，依本人喜好即可。",
+    "monkey": "本命年由年支判斷，不是從生日開始。",
+    "rooster": "年表與農民曆上的日沖不同，請分開閱讀。",
+    "dog": "一個生肖可能同時列在兩欄，不等於要辦兩次。",
+    "pig": "先確認家人是想登記還是單純陪同參拜。"
+  }
+}
