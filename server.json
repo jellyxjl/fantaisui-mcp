@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.jellyxjl/fantaisui-mcp",
+  "title": "Fantaisui Chinese Almanac & Taiwan Temples",
+  "description": "Chinese zodiac Lichun 1945-2028 calculator, Fan Tai Sui checker & 2027 Taiwan temples directory.",
+  "websiteUrl": "https://fantaisui.app",
+  "repository": {
+    "url": "https://github.com/jellyxjl/fantaisui-mcp",
+    "source": "github",
+    "id": "1514992631"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://fantaisui.app/mcp"
+    }
+  ]
+}
