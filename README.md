@@ -3,6 +3,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 [![Remote MCP](https://img.shields.io/badge/MCP-Streamable%20HTTP%20%2B%20Stdio-9b402d)](https://fantaisui.app/mcp)
 [![Powered by Fantaisui](https://img.shields.io/badge/Web%20Tool-fantaisui.app-18392f)](https://fantaisui.app/)
+[![Fantaisui MCP connector](https://glama.ai/mcp/connectors/io.github.jellyxjl/fantaisui-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jellyxjl/fantaisui-mcp)
 
 A **deterministic, zero-hallucination Model Context Protocol (MCP) server** for Chinese zodiac calculation across the **Lichun (立春) solar-term boundary vs. Lunar New Year Day 1 (1945–2028)**, 5-category **Fan Tai Sui (犯太歲：值、沖、刑、害、破)** family lookups (2026–2028), **Xie Tai Sui (謝太歲)** ritual dates, and **verified 2027 (民國 116 年) Taiwan 14 major temples An Tai Sui (安太歲／點燈)** announcements.
 
