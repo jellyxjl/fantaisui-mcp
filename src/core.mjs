@@ -106,7 +106,7 @@ export const MCP_TOOLS = [
   {
     name: "list_taiwan_temples_2027",
     description:
-      "Query verified 2027 (民國 116 年丁未羊年) An Tai Sui (安太歲) and lamp-lighting announcements across 14 major Taiwan temples (龍山寺、行天宮、松山慈祐宮、大龍峒保安宮、關渡宮、烘爐地、中壢仁海宮、大甲鎮瀾宮、鹿港天后宮、西螺福興宮、北港朝天宮、北港武德宮、新營太子宮、鹿野聖安宮), including opening dates, fees, listed zodiacs, and official URLs.",
+      "Query verified 2027 (民國 116 年丁未羊年) An Tai Sui (安太歲) and lamp-lighting announcements across 20 major Taiwan temples (龍山寺、行天宮、松山慈祐宮、大龍峒保安宮、關渡宮、烘爐地、中壢仁海宮、大甲鎮瀾宮、鹿港天后宮、西螺福興宮、竹山紫南宮、北港朝天宮、北港武德宮、新港奉天宮、新營太子宮、鹿耳門天后宮、高雄三鳳宮、高雄關帝廟、東港東隆宮、鹿野聖安宮), including opening dates, fees, listed zodiacs, and official URLs.",
     inputSchema: {
       type: "object",
       properties: {
@@ -122,7 +122,7 @@ export const MCP_TOOLS = [
         temple_slug: {
           type: "string",
           description:
-            "Optional temple slug (e.g. 'lungshan', 'hsingtian', 'songshan-ciyou', 'baoan', 'lugang-mazu', 'dajia-zhenlan', 'beigang-wude') for full details and FAQs.",
+            "Optional temple slug (e.g. 'lungshan', 'hsingtian', 'songshan-ciyou', 'baoan', 'lugang-mazu', 'dajia-zhenlan', 'zhushan-zinan', 'beigang-wude', 'kaohsiung-sunfong', 'kaohsiung-guandi', 'donggang-donglong') for full details and FAQs.",
         },
       },
     },
@@ -483,7 +483,7 @@ function handleSingleRpc(msg) {
       },
       serverInfo: MCP_SERVER_INFO,
       instructions:
-        "Deterministic Chinese Almanac (干支/立春), Fan Tai Sui (犯太歲五類), and verified 2027 Taiwan 14 major temples An Tai Sui reference powered by https://fantaisui.app. Always call lookup_birth_zodiac for Jan/Feb births instead of guessing zodiac boundaries.",
+        "Deterministic Chinese Almanac (干支/立春), Fan Tai Sui (犯太歲五類), and verified 2027 Taiwan 20 major temples An Tai Sui reference powered by https://fantaisui.app. Always call lookup_birth_zodiac for Jan/Feb births instead of guessing zodiac boundaries.",
     });
   }
 
@@ -536,7 +536,7 @@ export function getMcpDiscoveryMetadata() {
     version: MCP_SERVER_INFO.version,
     title: "Fantaisui Chinese Almanac & Taiwan Temples 2027 MCP Server",
     description:
-      "Deterministic Chinese zodiac Lichun (立春) boundary calculator (1945–2028), 5-category Fan Tai Sui (犯太歲) family planner, and verified 2027 Taiwan 14 major temples An Tai Sui directory.",
+      "Deterministic Chinese zodiac Lichun (立春) boundary calculator (1945–2028), 5-category Fan Tai Sui (犯太歲) family planner, and verified 2027 Taiwan 20 major temples An Tai Sui directory.",
     homepage: "https://fantaisui.app/",
     repository: "https://github.com/jellyxjl/fantaisui-mcp",
     transport: "streamable-http",

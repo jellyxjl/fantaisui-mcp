@@ -1,7 +1,7 @@
 {
   "name": "fantaisui-mcp",
   "version": "1.0.0",
-  "description": "Deterministic Chinese Almanac (干支/立春 Lichun 1945-2028), Fan Tai Sui (犯太歲五類), and verified 2027 Taiwan 14 major temples An Tai Sui MCP Server.",
+  "description": "Deterministic Chinese Almanac (干支/立春 Lichun 1945-2028), Fan Tai Sui (犯太歲五類), and verified 2027 Taiwan 20 major temples An Tai Sui MCP Server.",
   "type": "module",
   "homepage": "https://fantaisui.app",
   "repository": {

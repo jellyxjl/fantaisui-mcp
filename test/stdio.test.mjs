@@ -75,13 +75,23 @@ test("Stdio MCP server completes initialize, tools/list, and all 4 deterministic
         arguments: { worship_type: "both" },
       },
     },
+    {
+      jsonrpc: "2.0",
+      id: 7,
+      method: "tools/call",
+      params: {
+        name: "list_taiwan_temples_2027",
+        arguments: {},
+      },
+    },
   ]);
 
-  assert.equal(replies.length, 6);
+  assert.equal(replies.length, 7);
   assert.equal(replies[0].result.serverInfo.name, "fantaisui-almanac-mcp");
   assert.equal(replies[1].result.tools.length, 4);
   assert.equal(replies[2].result.structuredContent.zodiac_by_lichun.zh, "蛇");
   assert.equal(replies[3].result.structuredContent.family_merged_solar_term_dates_2027.merged_unique_date_count, 6);
   assert.match(replies[4].result.structuredContent.temple.open_time_2027, /06:30/);
   assert.equal(replies[5].result.structuredContent.key_dates.close_2026_horse_year.gregorian_date, "2027-01-31");
+  assert.equal(replies[6].result.structuredContent.count, 20);
 });
